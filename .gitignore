@@ -1,0 +1,13 @@
+# Raw datasets (link source in README instead)
+data/raw/
+
+# macOS system files
+.DS_Store
+
+# SQLite temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Editor / IDE files
+.vscode/
